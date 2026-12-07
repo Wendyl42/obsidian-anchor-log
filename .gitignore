@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output (published via GitHub Releases for BRAT)
+main.js
+*.js.map
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
