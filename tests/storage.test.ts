@@ -19,6 +19,9 @@ test("config.md round-trips event definitions, descriptions, and pairs", () => {
 	assert.match(md, /type: anchor-log-config/);
 	assert.match(md, /洗澡耗时/);
 	assert.match(md, /双脚落地离开床铺/);
+	assert.match(md, /## 月度日志格式（供 AI Agent 解析）/);
+	assert.match(md, /YYYY-MM\.md/);
+	assert.match(md, /backfilled: true/);
 
 	const parsed = parseConfigMarkdown(md);
 	assert.ok(parsed);

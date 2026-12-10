@@ -1,7 +1,7 @@
 {
 	"id": "anchor-log",
 	"name": "Anchor Log",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"minAppVersion": "1.5.0",
 	"description": "Low-friction daily anchor timestamp logger with cross-midnight/timezone-safe trends and Agent-friendly Markdown storage.",
 	"author": "Wendyl42",

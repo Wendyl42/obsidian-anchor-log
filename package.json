@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-anchor-log",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Low-friction daily behavior anchor timestamp logger for Obsidian (desktop & mobile) with Agent-friendly Markdown storage.",
 	"main": "main.js",
 	"type": "module",
